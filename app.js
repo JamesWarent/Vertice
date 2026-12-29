@@ -148,7 +148,7 @@
   const info = {
     terms:["Términos y condiciones","VÉRTICE es una experiencia de demostración. Los contenidos y las cifras de esta página son ejemplos. Los términos definitivos se publicarán antes del lanzamiento."],
     privacy:["Política de privacidad","Esta demostración no envía los datos del formulario a un servidor ni crea cuentas. La política definitiva estará disponible antes del lanzamiento."],
-    help:["Ayuda","Explora el catálogo, utiliza los filtros para encontrar historias y consulta las estadísticas de demostración. El registro y la calificación estarán disponibles en la plataforma final."]
+    help:["Ayuda","Explora el catálogo, utiliza los filtros para encontrar historias y consulta las estadísticas de demostración. El botón «Calificar proyecto» abre el formulario de opinión. El registro es una demostración y no crea cuentas reales."]
   };
   $$("[data-info]").forEach(b => b.onclick = () => {
     const [title,body] = info[b.dataset.info]; showModal('<h2 id="modal-title">' + title + '</h2><p>' + body + '</p>');

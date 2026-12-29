@@ -1,5 +1,5 @@
 // Configuración editable. Sustituye los datos de ejemplo cuando exista una fuente real.
-const URL_CALIFICACION = "URL_PENDIENTE";
+const URL_CALIFICACION = "https://docs.google.com/forms/d/e/1FAIpQLSe-YZ6EPmlUYNKPPfFMZ9C_Gextl9qwwgId1gSoYs_t2JjzVQ/viewform?usp=header";
 const VERTICE_DATA = {
   benefits: [
     {name:"INVESTIGA", icon:"search", description:"Descubre pistas, conecta evidencias y encuentra respuestas ocultas en historias originales."},
